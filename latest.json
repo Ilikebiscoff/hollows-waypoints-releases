@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "file": "https://raw.githubusercontent.com/Ilikebiscoff/hollows-waypoints-releases/main/hollows-waypoints-1.4.0.jar",
-  "sha256": "01f1f66ebddc797c6f7a6b49ecc12531d8231e7d3f36bd28ee755815cec312a7",
-  "size": 497570,
-  "notes": "Four boss structures, record order, numbered highlights and the updater. Structure lists are not tested in game."
+  "version": "1.5.0",
+  "file": "https://raw.githubusercontent.com/Ilikebiscoff/hollows-waypoints-releases/main/hollows-waypoints-1.5.0.jar",
+  "sha256": "e45285f1ea32ab6caeb17094ca4542ed509889c392930f1135649ba7142ea2f6",
+  "size": 545043,
+  "notes": "Everything is now in one menu: press R. No commands. Your settings carry over. The four structures are still not tested in game."
 }
